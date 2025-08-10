@@ -1,0 +1,88 @@
+<!-- login.component.html -->
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="row shadow rounded overflow-hidden">
+                <!-- Lado Esquerdo -->
+                <div class="col-md-5 bg-light d-flex align-items-center justify-content-center text-center p-4">
+                    <h4 class="fw-bold">DAM - Direção dos Assuntos Multilaterais do Mirex</h4>
+                </div>
+
+                <!-- Divisor -->
+                <div class="col-md-1 d-flex align-items-center justify-content-center">
+                    <div class="border-start h-75" style="width: 2px;"></div>
+                </div>
+
+                <!-- Lado Direito -->
+                <div class="col-md-6 p-4">
+                    <div class="text-center ">
+                        <img src="assets/LoginIcons/mirex-logo.jpg" alt="Logotipo" class="img-fluid" width="200">
+                    </div>
+
+                    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+                        <!-- Campo Email -->
+                        <div class="mb-1 email-field">
+                            <label class="form-label d-flex align-items-center gap-2" for="email">
+                                <img src="assets/LoginIcons/mail.png" alt="Usuário" width="20"> Email
+                            </label>
+                            <input type="mail" class="form-control" placeholder="Digite seu email" name="email"
+                                id="email" formControlName="email">
+                            <!------------------------------------------------------------>
+                            <div class="errors" *ngIf="this.loginForm.get('email')?.invalid && 
+                                loginForm.get('email')?.dirty ||submitted
+                                ">
+                                <div class="email-requirement text-danger"
+                                    *ngIf="loginForm.get('email')?.errors?.['required']"> Um email é obrigatorio</div>
+                                <div class="email-pattern text-danger"
+                                    *ngIf="loginForm.get('email')?.errors?.['pattern']"> O email deve seguir o formato
+                                    requerid</div>
+
+                            </div>
+                        </div>
+
+                        <!-- Campo Senha com botão de mostrar/ocultar -->
+                        <div class="mb-3 passwoed-field">
+                            <label class="form-label d-flex align-items-center gap-2" for="password">
+                                <img src="assets/LoginIcons/key.png" alt="Senha" width="20"> Password
+                            </label>
+                            <div class="input-group">
+                                <input [type]="showPassword ? 'text' : 'password'" class="form-control" id="password"
+                                    class="form-control me-2" placeholder="Digite sua senha" name="password"
+                                    formArrayName="password" formControlName="password" />
+                                <button class="btn btn-outline-secondary" type="button" (click)="togglePassword()"
+                                    tabindex="-1">
+                                    <img [src]="showPassword ? 'assets/LoginIcons/eye-off.png' : 'assets/LoginIcons/eye.png'"
+                                        alt="Mostrar senha" width="20">
+                                </button>
+                            </div>
+                            <div *ngIf="this.loginForm.get('password')?.invalid &&
+                            this.loginForm.get('password')?.dirty|| submitted||
+                            this.loginForm.get('password')?.touched
+                            ">
+                                <div class="password-requirement text-danger"
+                                    *ngIf="this.loginForm.get('password')?.errors?.['required']"> A password is required
+                                </div>
+                                <div class="password-minlength text-danger"
+                                    *ngIf="this.loginForm.get('password')?.errors?.['minlength']">at least eigth
+                                    characters</div>
+                            </div>
+                        </div>
+
+                        <!-- Botão de Entrar -->
+                        <div class="d-flex flex-column gap-2">
+                            <button type="submit"
+                                class="btn btn-primary w-100 d-flex align-items-center justify-content-center gap-2">
+                                <img src="assets/LoginIcons/login.png" alt="Entrar" width="20"> Entrar
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Link de Registro 
+                    <div class="text-center mt-3 text-muted">
+                        Novo por aqui? <a href="#">Registre-se agora</a>
+                    </div>-->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

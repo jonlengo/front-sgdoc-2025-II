@@ -1,0 +1,79 @@
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+}
+
+.divider {
+    width: 2px;
+    background-color: #ccc;
+    height: 100%;
+}
+
+.btn-custom {
+    background-color: #8BC1BD;
+    border-color: #8BC1BD;
+}
+
+.btn-custom:hover {
+    background-color: #76A9A6;
+    border-color: #76A9A6;
+}
+
+.btn-secondary {
+    background-color: #FDC830;
+    border-color: #FDC830;
+    color: black;
+}
+
+.btn-secondary:hover {
+    background-color: #EAB308;
+    border-color: #EAB308;
+}
+
+.button-container {
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+}
+
+.text-muted {
+    color: black;
+}
+
+.text-muted a {
+    color: blue;
+    text-decoration: none;
+}
+
+.text-muted a:hover {
+    text-decoration: underline;
+}
+
+.form-control {
+    background-color: #D9D9D9;
+}
+
+
+.container {
+    display: flex;
+    justify-content: center;
+
+    /* Centraliza horizontalmente */
+    align-items: center;
+    /* Centraliza verticalmente */
+    height: 100vh;
+    /* Ocupa a altura total da tela */
+
+}
+
+.text-center {
+    margin-bottom: 1px;
+    /* Ajuste para o espaçamento desejado */
+}
+
+.email-requirement .email-pattern .password-requirement .password-minlength {
+    color: red;
+}

@@ -1,0 +1,8 @@
+:host ::ng-deep .p-button {
+    margin-right: 5px;
+    margin-left: 2px;
+}
+:host ::ng-deep .Input{
+    width:92%;
+
+}

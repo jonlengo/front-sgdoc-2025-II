@@ -1,0 +1,40 @@
+<div class="card flex justify-content-center">
+    <div class="directorios">
+        <p class=" pt-3 ps-2">Directorios:</p>
+        <div class="direct-options">
+            <div class="filtro">
+            <button (click)="olamundo()" class="buttons-property search-button ">
+                <i class="pi pi-search"></i>
+            </button>
+            <h4 class="search-name">Search</h4>
+            <button (click)="olamundo()" class="buttons-property">
+                <i class="pi pi-file-plus"></i>
+            </button>
+            <button (click)="olamundo()" class="buttons-property">
+                <i class="pi pi-folder-plus"></i>
+            </button>
+            <button (click)="olamundo()" class="buttons-property">
+                <i class="pi pi-trash"></i>
+            </button>
+                
+            </div>
+        
+        </div>
+        
+    </div>
+  
+    <p-tree class="w-full md:w-30rem tree" [value]="files" 
+    [draggableNodes]="true" [droppableNodes]="true"
+        draggableScope="self" droppableScope="self" [filter]="true" filterPlaceholder="busca rapida"
+        scrollHeight="250px" [virtualScroll]="true" [virtualScrollItemSize]="46" selectionMode="single"
+        [(selection)]="selectedFile" (onNodeExpand)="nodeExpand($event)" (onNodeCollapse)="nodeCollapse($event)"
+        (onNodeSelect)="nodeSelect($event)" (onNodeUnselect)="nodeUnselect($event)" >
+        <!----
+        <ng-template let-node pTemplate="default">
+            <img *ngIf="node.icon" [src]="node.icon" width="16" class="mr-2" />
+            <img *ngIf="node.expanded && node.expandedIcon" [src]="node.expandedIcon" width="16" class="mr-2" />
+            <img *ngIf="!node.expanded && node.collapsedIcon" [src]="node.collapsedIcon" width="16" class="mr-2" />
+            {{ node.label }}
+        </ng-template>-->
+    </p-tree>
+</div>

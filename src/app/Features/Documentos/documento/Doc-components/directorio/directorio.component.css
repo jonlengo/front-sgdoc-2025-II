@@ -1,0 +1,126 @@
+.tree-node {
+    display: flex;
+    align-items: center;
+    padding: 2px;
+}
+
+.tree-invisible {
+    display: none;
+}
+
+.treeview {
+    margin-top: 10px;
+    background-color: transparent;
+    margin-left: 0;
+}
+
+mat-icon {
+    margin-right: 6px;
+}
+
+.folder-icon {
+    color: #f9a825;
+    /* amarelo para pastas */
+}
+
+.file-icon {
+    color: #1976d2;
+    /* azul para arquivos */
+}
+
+.tree-container {
+    max-height: 400px;
+    min-height: 400px;
+    /* Altura máxima visível */
+    overflow-y: auto;
+    /* Scroll aparece automaticamente */
+    /* border: 1px solid #ccc;
+    /* Opcional, só para visualização */
+    padding: 2px;
+}
+
+.treeview {
+    width: 100%;
+}
+
+.folder-icon,
+.file-icon {
+    margin-right: 8px;
+}
+
+.tree-invisible {
+    display: none;
+}
+.directorios{
+    background-color: silver;
+    height: 30px;
+    width: 100%;
+    align-items: center;
+    padding: 3px;
+    display: flex;
+}
+
+::ng-deep .pi-folder,
+::ng-deep .pi-folder-open {
+    color: gold !important;
+}
+
+::ng-deep .pi-file {
+    color: blue !important;
+}
+.buttons-property{
+    border: none;
+    cursor: pointer;
+    background: none;
+}
+.direct-options{
+    justify-content: flex-end;
+    margin-left: auto;
+    
+}
+.search-button{
+    z-index: 1;
+}
+.search-name{
+    z-index: 2;
+    font-size: 2px;
+    
+}
+:host ::ng-deep .p-tree ul,
+ol,
+dl{
+    padding: 0 !important;
+    border-bottom: 0 !important;
+    border-radius: 0 !important;
+
+}
+:host ::ng-deep .p-tree {
+    border: none !important;
+    /* remove borda */
+    background: transparent !important;
+    /* remove fundo branco */
+    /*color: inherit !important;
+    /* herda a cor do texto do elemento pai */
+    padding: 5px !important;
+    padding-top: 2px;
+    height: 100%;
+    
+
+    /* remove espaçamento interno */
+   
+    /* remove cantos arredondados */
+}
+
+.card {
+    --bs-card-border-width: 0;
+}
+
+:host ::ng-deep .p-tree-filter p-inputtext p-component{
+    padding: 6px !important;
+    padding-top: 5px;
+
+}
+
+
+
+

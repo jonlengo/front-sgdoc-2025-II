@@ -1,0 +1,9 @@
+<div class="gap-3 ">
+    <p-button class="mr-3 " label="clear" 
+    [outlined]="true" 
+    icon="pi pi-filter-slash"
+     (onClick)="clear()">
+    </p-button>
+    <input pInputText type="text" [(ngModel)]="searchValue" (input)="OnInputChange($event)" placeholder="Busca rápida"
+        class="p-inputtext-sm Input" />
+</div>
